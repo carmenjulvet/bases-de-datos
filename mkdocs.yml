@@ -55,6 +55,7 @@ markdown_extensions:
 
 nav:
   - Inicio: index.md
+  - 1.- Sistemas de almacenamiento: ut01-almacenamiento.md
   # Descomenta y crea estos archivos conforme vayas avanzando:
   # - 1.- Sistemas de almacenamiento: ut01-almacenamiento.md
   # - 2.- Diseño conceptual (Modelo E/R): ut02-modelo-er.md
