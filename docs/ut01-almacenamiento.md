@@ -73,3 +73,4 @@ Cualquier aplicación web que almacene datos de usuarios en España debe cumplir
     
     1. ¿Qué ocurre si dos clientes compran el último artículo en stock exactamente en el mismo milisegundo?
     2. ¿Qué ventajas aportaría migrar ese fichero a un SGBD relacional?
+    dsfasdfsadf
