@@ -1,1 +1,64 @@
-site_name: My Docs
+site_name: Bases de Datos - 
+site_description: Apuntes y materiales del módulo 0484 de Bases de Datos 
+site_url: https://github.io
+repo_url: https://github.com
+repo_name: carmenjulvet/bases-de-datos
+
+theme:
+  name: material
+  language: es
+  icon:
+    logo: material/database
+    repo: fontawesome/brands/github
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+  palette:
+    # Modo claro
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+    # Modo oscuro
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - tables
+
+nav:
+  - Inicio: index.md
+  # Descomenta y crea estos archivos conforme vayas avanzando:
+  # - 1.- Sistemas de almacenamiento: ut01-almacenamiento.md
+  # - 2.- Diseño conceptual (Modelo E/R): ut02-modelo-er.md
+  # - 3.- Diseño lógico (Modelo Relacional): ut03-modelo-relacional.md
+
+copyright: LicenciaXXXX - Módulo 0484 Bases de Datos 
+

@@ -1,17 +1,26 @@
-# Welcome to MkDocs
+# Bases de Datos (DAW)
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Apuntes y actividades del módulo profesional **Bases de Datos** (CFGS en Desarrollo de Aplicaciones Web).
 
-## Commands
+## Resultados de Aprendizaje
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+* **RA1 (6%):** Reconoce elementos y funciones de los SGBD.
+* **RA2 (8%):** Crea bases de datos relacionales.
+* **RA3 (30%):** Consulta datos con herramientas y lenguaje SQL.
+* **RA4 (8%):** Modifica información almacenada.
+* **RA5 (18%):** Desarrolla procedimientos y funciones almacenadas.
+* **RA6 (24%):** Diseña modelos relacionales normalizados desde diagramas E/R.
+* **RA7 (6%):** Gestiona bases de datos no relacionales.
 
-## Project layout
+## Planificación del curso
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+```mermaid
+timeline
+    title Trimestres DAW
+    section 1ª Evaluación
+        Bloque 1 : Sistemas de almacenamiento : Diseño E/R y Relacional
+    section 2ª Evaluación
+        Bloque 2 : Creación (DDL) : Consultas y modificación (DML)
+    section 3ª Evaluación
+        Bloque 3 : Programación en BD : Bases de datos NoSQL
+```
