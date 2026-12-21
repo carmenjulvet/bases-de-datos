@@ -3,14 +3,14 @@ title: 1. Sistemas de almacenamiento
 description: Introducción a las bases de datos, ficheros, SGBD y protección de datos.
 ---
 
-# 0.- Sistemas de almacenamiento
+# 1.- Sistemas de almacenamiento
 
 !!! info "Propuesta didáctica"
     En esta unidad trabajaremos el **RA1**: *Reconoce los elementos de las bases de datos analizando sus funciones y valorando la utilidad de los sistemas gestores*.
 
     * **Criterios trabajados:** CE1a, CE1b, CE1c, CE1d, CE1e, CE1f, CE1i.
 
-## 1.- Introducción
+## 1. Introducción
 
 La necesidad de registrar y gestionar grandes volúmenes de datos acompaña a la humanidad desde la antigüedad. Mucho antes de la existencia de los ordenadores, las sociedades ya manejaban información a gran escala:
 
@@ -33,6 +33,9 @@ flowchart LR
     B -->|Asimilación y análisis| C[Conocimiento<br/><i>Toma de decisiones</i>]
 ```
 
+!!! info "El papel de las Bases de Datos en la actualidad"
+    Toda organización funciona como un **sistema de información** compuesto por recursos humanos, materiales y servicios. En la sociedad moderna, las **Bases de Datos (BD)** y los **Sistemas Gestores de Bases de Datos (SGBD)** se han vuelto imprescindibles: sostienen desde una aplicación móvil o un comercio electrónico hasta la sanidad, la banca o la administración pública, permitiendo almacenar y consultar millones de registros en milisegundos.
+
 ## 2. Almacenamiento mediante ficheros
 
 Antes de los sistemas gestores modernos, las aplicaciones guardaban su estado directamente en archivos del sistema operativo.
@@ -44,13 +47,11 @@ Antes de los sistemas gestores modernos, las aplicaciones guardaban su estado di
 
 ### Tipos de acceso
 
-| Tipo de acceso | Funcionamiento | Caso de uso habitual |
-| :--- | :--- | :--- |
-| **Secuencial** | Lee los registros en orden desde el principio hasta encontrar el buscado. | Archivos de registro (*logs*) del servidor. |
-| **Directo / Aleatorio** | Calcula la posición exacta del registro sin recorrer los anteriores. | Acceso rápido mediante identificadores o punteros. |
-| **Indexado** | Combina una zona de datos con una tabla de índices clave-dirección. | Búsquedas ordenadas por clave primaria. |
+* **Secuencial:** lee los registros en orden desde el principio hasta encontrar el buscado (habitual en archivos de registro o *logs*).
+* **Directo o aleatorio:** calcula la posición exacta del registro sin recorrer los anteriores mediante identificadores o punteros.
+* **Indexado:** combina una zona de datos con una tabla de índices clave-dirección para agilizar búsquedas ordenadas.
 
-!!! warning "Limitaciones en aplicaciones web"
+!!! warning "Limitaciones en aplicaciones multiusuario"
     Los ficheros presentan **dependencia físico-lógica** (si cambia el formato del archivo, hay que reescribir el código de la aplicación), alta **redundancia** y problemas graves ante el **acceso concurrente** de múltiples usuarios simultáneos.
 
 ## 3. Bases de Datos y SGBD
@@ -75,7 +76,7 @@ Para lograr la **independencia física y lógica** de los datos, los SGBD separa
 
 ## 4. Legislación sobre protección de datos
 
-Cualquier aplicación web que almacene datos de usuarios en España debe cumplir el **RGPD** (Reglamento Europeo) y la **LOPDGDD** (Ley Orgánica 3/2018), bajo la supervisión de la **AEPD**.
+Cualquier aplicación que almacene datos de usuarios en España debe cumplir el **RGPD** (Reglamento Europeo) y la **LOPDGDD** (Ley Orgánica 3/2018), bajo la supervisión de la **AEPD**.
 
 * **Principios clave:** consentimiento explícito, minimización de datos, limitación del plazo de conservación y deber de confidencialidad.
 * **Derechos del usuario (ARSOPOL):** acceso, rectificación, supresión (derecho al olvido), oposición, portabilidad y limitación del tratamiento.
@@ -84,7 +85,7 @@ Cualquier aplicación web que almacene datos de usuarios en España debe cumplir
 ## 5. Actividades propuestas
 
 ??? example "Actividad 1: Análisis de almacenamiento"
-    Imagina una tienda online desarrollada en DAW que guarda los pedidos en un archivo `pedidos.csv`.
+    Imagina una aplicación de gestión de pedidos que guarda las compras en un archivo `pedidos.csv`.
     
     1. ¿Qué ocurre si dos clientes compran el último artículo en stock exactamente en el mismo milisegundo?
     2. ¿Qué ventajas aportaría migrar ese fichero a un SGBD relacional?
